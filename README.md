@@ -1,3 +1,13 @@
+# 街机厅（基于 RetroBat 的定制版）
+
+这是 [RetroBat](https://github.com/RetroBat-Official/retrobat) 的定制分支：中文界面、开机直接进入街机列表、FinalBurn Neo 为默认模拟器、拳皇97 等经典街机游戏显示中文名。
+
+👉 **Windows 安装和放游戏的步骤见 [arcadehall/README-zh.md](arcadehall/README-zh.md)**
+
+本分支不含任何游戏 ROM / BIOS。遵循 RetroBat 许可证（LGPLv3 / CC BY-NC-SA 4.0），仅限非商业使用。
+
+---
+
 <h1 align="left">
   <br>
   <a href="https://www.retrobat.org/"><img src="https://github.com/RetroBat-Official/retrobat/blob/main/resources/retrobat_logo.png" alt="retrobat" width="500"></a>

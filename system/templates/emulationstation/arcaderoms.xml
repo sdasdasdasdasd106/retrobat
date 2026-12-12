@@ -59,7 +59,7 @@
   <rom id="1943mii" vert="true" name="1943 - The Battle of Midway Mark II (US)" />
   <rom id="1943u" vert="true" name="1943: The Battle of Midway (US)" cloneof="1943" />
   <rom id="1943ua" vert="true" name="1943: The Battle of Midway (US)" cloneof="1943" />
-  <rom id="1944" name="1944: The Loop Master (US 000620)" />
+  <rom id="1944" name="1944：超级舰队" />
   <rom id="1944ad" name="1944 - the loop master (000620 USA Phoenix Edition, alt)" />
   <rom id="1944d" name="1944: The Loop Master (USA 000620 Phoenix Edition) (bootleg)" cloneof="1944" />
   <rom id="1944j" name="1944: The Loop Master (Japan 000620)" cloneof="1944" />
@@ -72,7 +72,7 @@
   <rom id="1945kiiio" vert="true" name="1945k III (older, OPCX1 PCB)" cloneof="1945kiii" />
   <rom id="1945kiiipt" vert="true" name="1945k III (Promat license, OPCX1 PCB)" cloneof="1945kiii" />
   <rom id="19in1" vert="true" name="19 in 1 MAME bootleg" cloneof="39in1" />
-  <rom id="19xx" vert="true" name="19XX: The War Against Destiny (US 951207)" />
+  <rom id="19xx" vert="true" name="19XX" />
   <rom id="19xxa" vert="true" name="19XX: The War Against Destiny (Asia 951207)" cloneof="19xx" />
   <rom id="19xxar1" vert="true" name="19XX: The War Against Destiny (Asia 951207)" cloneof="19xx" />
   <rom id="19xxb" vert="true" name="19XX: The War Against Destiny (Brazil 951218)" cloneof="19xx" />
@@ -1871,7 +1871,7 @@
   <rom id="aof2s01" name="Art of Fighting 2 (Added Palette For Hidden Characters V1)" />
   <rom id="aof2s02" name="Art of Fighting 2 (Added Palette For Hidden Characters V2)" />
   <rom id="aof2s03" name="Art of Fighting 2 (Boss With Simple Attack Edition, 2018-12-16)" />
-  <rom id="aof3" name="Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden" />
+  <rom id="aof3" name="龙虎之拳3" />
   <rom id="aof3b" name="Art of Fighting 3 (Enable Hidden Characters V1)" />
   <rom id="aof3bh" name="Art of Fighting 3 (Enable Hidden Characters V2)" />
   <rom id="aof3e" name="Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden (Earlier)" />
@@ -4002,7 +4002,7 @@
   <rom id="blazeonj" name="Blaze On (Japan)" cloneof="blazeon" />
   <rom id="blazer" vert="true" name="Blazer (Japan)" />
   <rom id="blazlaz" name="Blazing Lazers" />
-  <rom id="blazstar" name="Blazing Star" />
+  <rom id="blazstar" name="闪亮之星" />
   <rom id="blazstarcm" name="Blazing Star (Stage Select hack)" />
   <rom id="blazstre" name="Blazing Star (Earlier)" />
   <rom id="blbeauty" name="Black Beauty (Shuffle)" />
@@ -4662,7 +4662,7 @@
   <rom id="bublbob2o" name="Bubble Bobble II (Ver 2.5O 1994/10/05)" cloneof="bublbob2" />
   <rom id="bublbob2p" name="Bubble Bobble 2 (prototype)" cloneof="bublbob2" />
   <rom id="bublbobf" name="Bubble Bobble (French, set 1)" />
-  <rom id="bublbobl" name="Bubble Bobble" />
+  <rom id="bublbobl" name="泡泡龙" />
   <rom id="bublbobl1" name="Bubble Bobble (older)" cloneof="bublbobl" />
   <rom id="bublboblb" name="Bubble Bobble (for Bobble Bobble PCB)" cloneof="bublbobl" />
   <rom id="bublboblp" name="Bubble Bobble (prototype on Tokio hardware)" cloneof="bublbobl" />
@@ -5134,7 +5134,7 @@
   <rom id="captcmzs" name="Captain Commando (God of War, Hack)" />
   <rom id="captcmzt" name="Captain Commando (Journey, Hack)" />
   <rom id="captcomj" name="Captain Commando (Japan)" />
-  <rom id="captcomm" name="Captain Commando (World)" />
+  <rom id="captcomm" name="名将" />
   <rom id="captcommb" name="Captain Commando (bootleg)" cloneof="captcomm" />
   <rom id="captcommb2" name="Captain Commando (bootleg with 2xMSM5205)" cloneof="captcomm" />
   <rom id="captcommb3" name="Captain Commando (bootleg set 3 (with YM2151 + 2xMSM5205), 911014 other country)" />
@@ -7840,7 +7840,7 @@
   <rom id="ddra" name="Dance Dance Revolution (GN845 VER. AAA)" cloneof="dstage" />
   <rom id="ddragn2u" name="Double Dragon II - The Revenge (US)" />
   <rom id="ddrago3b" name="Double Dragon 3 - The Rosetta Stone (bootleg)" />
-  <rom id="ddragon" name="Double Dragon (Japan)" />
+  <rom id="ddragon" name="双截龙" />
   <rom id="ddragon2" name="Double Dragon II - The Revenge" />
   <rom id="ddragon2b" name="Double Dragon II - The Revenge (US, bootleg)" />
   <rom id="ddragon2b2" name="Double Dragon II: The Revenge (US, bootleg, set 2)" />
@@ -7900,7 +7900,7 @@
   <rom id="ddrstraw" name="Dance Dance Revolution Strawberry Shortcake" />
   <rom id="ddru" name="Dance Dance Revolution (GN845 VER. UAA)" cloneof="dstage" />
   <rom id="ddrusa" name="Dance Dance Revolution USA (G*A44 VER. UAA)" />
-  <rom id="ddsom" name="Dungeons &amp; Dragons: Shadow over Mystara (Euro 960619)" />
+  <rom id="ddsom" name="龙与地下城：秘影" />
   <rom id="ddsoma" name="Dungeons &amp; Dragons: Shadow over Mystara (Asia 960619)" cloneof="ddsom" />
   <rom id="ddsomar1" name="Dungeons &amp; Dragons: Shadow over Mystara (Asia 960208)" cloneof="ddsom" />
   <rom id="ddsomb" name="Dungeons &amp; Dragons: Shadow over Mystara (Brazil 960223)" cloneof="ddsom" />
@@ -7925,7 +7925,7 @@
   <rom id="ddsomur1" name="Dungeons &amp; Dragons: Shadow over Mystara (US 960209)" cloneof="ddsom" />
   <rom id="ddsprdmo" name="Double Dragon SpritePool demo" />
   <rom id="ddsprdmo1" name="Double Dragon SpritePool demo (newer)" />
-  <rom id="ddtod" name="Dungeons &amp; Dragons: Tower of Doom (Euro 940412)" />
+  <rom id="ddtod" name="龙与地下城：毁灭之塔" />
   <rom id="ddtoda" name="Dungeons &amp; Dragons: Tower of Doom (Asia 940113)" cloneof="ddtod" />
   <rom id="ddtodar1" name="Dungeons &amp; Dragons: Tower of Doom (Asia 940113)" cloneof="ddtod" />
   <rom id="ddtodd" name="Dungeons &amp; Dragons: Tower of Doom (Euro 940412 Phoenix Edition) (bootleg)" cloneof="ddtod" />
@@ -8280,7 +8280,7 @@
   <rom id="dingo" vert="true" name="Dingo" />
   <rom id="dingoe" vert="true" name="Dingo (encrypted)" cloneof="dingo" />
   <rom id="dingov" vert="true" name="Dingo (Nuova Videotron bootleg)" cloneof="dingo" />
-  <rom id="dino" name="Cadillacs and Dinosaurs (World)" />
+  <rom id="dino" name="恐龙快打" />
   <rom id="dino1v3" name="Cadillacs and Dinosaurs (1v3, Hack)" />
   <rom id="dino3j" name="Cadillacs and Dinosaurs (Three Prohibitions, Hack)" />
   <rom id="dinoa" name="Cadillacs and Dinosaurs (Asia TW 930223)" cloneof="dino" />
@@ -9077,7 +9077,7 @@
   <rom id="doubldsp" name="Double Dragon (Special 2017, Hack)" />
   <rom id="double8l" name="Double 8 Line" />
   <rom id="doubledp" name="Double Dragon (Plus, Hack)" />
-  <rom id="doubledr" name="Double Dragon (NG)" />
+  <rom id="doubledr" name="双截龙（格斗版）" />
   <rom id="doubledrbh" name="Double Dragon (Boss hack)" />
   <rom id="doubledre2" name="Double Dragon Q (Boss hack Easy Special Attacks)" />
   <rom id="doubledres" name="Double Dragon (Easy Special Attacks)" />
@@ -12107,7 +12107,7 @@
   <rom id="ffeast" name="Frog Feast (NeoGeo)" />
   <rom id="ffeastd" name="Frog Feast demo" />
   <rom id="ffigh1v2" name="Final Fight (1v2, Hack)" />
-  <rom id="ffight" name="Final Fight (World)" />
+  <rom id="ffight" name="快打旋风" />
   <rom id="ffight2b" name="Final Fight 2 (SNES bootleg)" />
   <rom id="ffight3b" name="Final Fight 3 (SNES bootleg, set 1)" />
   <rom id="ffight3b2" name="Final Fight 3 (SNES bootleg, set 2)" cloneof="ffight3b" />
@@ -12987,7 +12987,7 @@
   <rom id="galactica2" vert="true" name="Galactica-2 (bootleg of Moon Alien Part 2)" cloneof="moonal2" />
   <rom id="galag88b" vert="true" name="Galaga '88 (set 2)" />
   <rom id="galag88j" vert="true" name="Galaga '88 (Japan)" />
-  <rom id="galaga" vert="true" name="Galaga (Namco)" />
+  <rom id="galaga" vert="true" name="大蜜蜂" />
   <rom id="galaga3" vert="true" name="Galaga 3 (set 1)" cloneof="gaplus" />
   <rom id="galaga3a" vert="true" name="Galaga 3 (set 2)" cloneof="gaplus" />
   <rom id="galaga3b" vert="true" name="Galaga 3 (GP3)" cloneof="gaplus" />
@@ -13397,7 +13397,7 @@
   <rom id="gardiab" vert="true" name="Gardia (bootleg)" cloneof="gardia" />
   <rom id="gardiaj" vert="true" name="Gardia (Japan, 317-0006)" cloneof="gardia" />
   <rom id="garogun" name="Garogun Seroyang (Korea)" />
-  <rom id="garou" name="Garou - Mark of the Wolves (set 1)" />
+  <rom id="garou" name="饿狼传说：狼之印记" />
   <rom id="garoub" name="Garou - Mark of the Wolves (Enable hidden characters)" />
   <rom id="garoubl" name="Garou - Mark of the Wolves (bootleg)" cloneof="garou" />
   <rom id="garoubs" name="Garou - Mark of the Wolves (Enable hidden characters, Hack)" />
@@ -19961,7 +19961,7 @@
   <rom id="knightb" vert="true" name="Knight Boy" cloneof="kikikai" />
   <rom id="knightba" vert="true" name="Knight Boy (Game Corporation bootleg)" cloneof="kikikai" />
   <rom id="knightct" name="Knights of the Round (Count, Hack)" />
-  <rom id="knights" name="Knights of the Round (World)" />
+  <rom id="knights" name="圆桌骑士" />
   <rom id="knights01" name="Knights of the Round (Stepping Value And Treasure Display Ver 2.1, 2011-07-12)" />
   <rom id="knights02" name="Knights of the Round (Unknown Hack)" />
   <rom id="knights03" name="Knights of the Round (911127 etc bootleg set 2)" />
@@ -20051,7 +20051,7 @@
   <rom id="kof10thu" name="Kof 10th Anniversary Unique (set 1)" />
   <rom id="kof10thub" name="Kof 10th Anniversary Unique (Portuguese)" />
   <rom id="kof10thud" name="Kof 10th Anniversary Unique (decrypted)" />
-  <rom id="kof2000" name="Kof 2000 (set 1)" />
+  <rom id="kof2000" name="拳皇2000" />
   <rom id="kof2000bc" name="The King of Fighters 2000 (Imitate BC 14 System, Hack By Aillis)" />
   <rom id="kof2000d" name="Kof2000 (Decrypted C)" />
   <rom id="kof2000ev" name="Kof2000 (Enhanced Version Super, 2014-11-04)" />
@@ -20127,7 +20127,7 @@
   <rom id="kof2000s66" name="Kof2000 (Resurgence Original, 2019-10-22)" />
   <rom id="kof2000s67" name="Kof2000 (Resurgence Simplify, 2020-07-08)" />
   <rom id="kof2000t" name="The King of Fighters 2000 (Optimized, Hack)" />
-  <rom id="kof2001" name="Kof 2001 (set 1)" />
+  <rom id="kof2001" name="拳皇2001" />
   <rom id="kof2001d" name="Kof2001 (NGM-262)(Decrypted C)" />
   <rom id="kof2001h" name="The King of Fighters 2001 (NGH-2621)" cloneof="kof2001" />
   <rom id="kof2001n" name="Kof2001 (Fully decrypted)" />
@@ -20178,7 +20178,7 @@
   <rom id="kof2001s46" name="Kof2001 (PS2 Krizalid Edition, 2019-12-12)" />
   <rom id="kof2001s47" name="Kof2001 (PS2 Plus, 2015-02-20)" />
   <rom id="kof2001s48" name="Kof2001 (Plus Blue Simplified Edition, 2020-02-26)" />
-  <rom id="kof2002" name="Kof 2002" />
+  <rom id="kof2002" name="拳皇2002" />
   <rom id="kof2002_prot" device="true" />
   <rom id="kof200215" name="Kof2002 Magic Plus II (Ultimate Enhancement Simplified Recruitment)" />
   <rom id="kof2002b" name="The King of Fighters 2002 (bootleg)" cloneof="kof2002" />
@@ -20298,7 +20298,7 @@
   <rom id="kof2002um" name="The King of Fighters - Fuchou Zhi Lu/Road to Revenge / The King of Fighters 2002 Unlimited Match (China)" />
   <rom id="kof2002umj" name="The King of Fighters 2002 Unlimited Match (Japan)" cloneof="kof2002um" />
   <rom id="kof2002x" name="Kof2002 (Babel ice field remix)" />
-  <rom id="kof2003" name="Kof 2003 (set 1)" />
+  <rom id="kof2003" name="拳皇2003" />
   <rom id="kof2003d" name="The King of Fighters 2003 (Decrypted)" />
   <rom id="kof2003f" name="Kof2003 Original (Fully Decrypted - Fixed)" />
   <rom id="kof2003h" name="The King of Fighters 2003 (NGH-2710)" cloneof="kof2003" />
@@ -20861,7 +20861,7 @@
   <rom id="kof2kyg" name="Kof2000 (Add Char set 1)" />
   <rom id="kof2kz" name="Kof2000 (Add Zero)" />
   <rom id="kof2kzs" name="Kof2000 (Add Char - MVS protection rem set 4)" />
-  <rom id="kof94" name="Kof'94" />
+  <rom id="kof94" name="拳皇94" />
   <rom id="kof94b" name="Kof'94 (Enable Hidden Characters Rev.1)" />
   <rom id="kof94bc" name="Kof'94 (Boss Colour Remix)" />
   <rom id="kof94blk" name="Kof'94 (Boss Fix Black Xtreme 0.8)" />
@@ -20903,7 +20903,7 @@
   <rom id="kof94seh" name="Kof'94 (Add Char - Ultra pow hack ABC)" />
   <rom id="kof94sri" name="Kof'94 (Super Ultra Remixed)" />
   <rom id="kof94y" name="Kof'94 (Hidden Characters-Fix Boss's error)" />
-  <rom id="kof95" name="Kof'95 (set 1)" />
+  <rom id="kof95" name="拳皇95" />
   <rom id="kof95a" name="The King of Fighters '95 (NGM-084, alt board)" cloneof="kof95" />
   <rom id="kof95b" name="Kof'95 (Enable Hidden Characters, set 2)" />
   <rom id="kof95bln" name="Kof'95 (Boss Like NeogeoCD Version Rev.1)" />
@@ -20954,7 +20954,7 @@
   <rom id="kof95sp2" name="Kof'95 (Special v1.0, 2017-06-13)" />
   <rom id="kof95xg" name="Kof'95 (Boss)" />
   <rom id="kof95y" name="Kof'95 (Add Char set 1)" />
-  <rom id="kof96" name="Kof'96 (set 1)" />
+  <rom id="kof96" name="拳皇96" />
   <rom id="kof96a" name="Kof'96 (NGM-214, Alternative Table)" cloneof="kof96" />
   <rom id="kof96ae" name="Kof'96 (10th Anniversary Edition set 4)" />
   <rom id="kof96ae1" name="Kof'96 (10th Anniversary Edition set 1)" />
@@ -21067,7 +21067,7 @@
   <rom id="kof96s49" name="Kof'96 (Remix Plus 2008SP, 2020-02-09)" />
   <rom id="kof96s50" name="Kof'96 (Aniversary Edition 2.3 Final Version Simplify The Move, 2020-05-27)" />
   <rom id="kof96seh" name="Kof'96 (Add Char - Ultra pow hack ABC)" />
-  <rom id="kof97" name="Kof'97 (set 1)" />
+  <rom id="kof97" name="拳皇97" />
   <rom id="kof97a" name="The King of Fighters '97 (set 2)" />
   <rom id="kof97aa" name="Kof'97 (#2 Athena Plus Version)" />
   <rom id="kof97ae" name="Kof'97 (10TH Anniversary)(set 1)" />
@@ -21703,7 +21703,7 @@
   <rom id="kof97yo" name="Kof'97 (Seven Yoga Community Imitation 98)" />
   <rom id="kof97z" name="Kof'97 (Hack Unknown, 2016-01-X4)" />
   <rom id="kof97zm" name="Kof'97 (ZMonanger)" />
-  <rom id="kof98" name="Kof'98 (set 1)" />
+  <rom id="kof98" name="拳皇98" />
   <rom id="kof98_prot" device="true" />
   <rom id="kof98a" name="The King of Fighters '98 - The Slugfest / King of Fighters '98 - Dream Match Never Ends (NGM-2420, alt board)" cloneof="kof98" />
   <rom id="kof98aas" name="Kof'98 (Asamiya Athena 99 Style)" />
@@ -21969,7 +21969,7 @@
   <rom id="kof98y" name="Kof'98 (Add Rugal)" />
   <rom id="kof98yh" name="Kof'98 (Add Rugal - Pow hack ABC in Extra Mode)" />
   <rom id="kof98zy" name="Kof'98 (Purple version)" />
-  <rom id="kof99" name="Kof'99 (set 1)" />
+  <rom id="kof99" name="拳皇99" />
   <rom id="kof99a" name="The King of Fighters '99 - Millennium Battle (set 2)" />
   <rom id="kof99ab" name="Kof'99 (Rolls moves sideways ver)" />
   <rom id="kof99ae" name="Kof'99 (Anniversary Edition)" />
@@ -23091,7 +23091,7 @@
   <rom id="lastblada" name="The Last Blade / Bakumatsu Roman - Gekka no Kenshi (NGM-2340, alt board)" />
   <rom id="lastbladh" name="The Last Blade / Bakumatsu Roman - Gekka no Kenshi (NGH-2340)" cloneof="lastblad" />
   <rom id="lastbladsp" name="The Last Blade / Bakumatsu Roman - Gekka no Kenshi (Special 2017, hack)" />
-  <rom id="lastbld2" name="The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi" />
+  <rom id="lastbld2" name="月华剑士2" />
   <rom id="lastbld2eh" name="The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi (Enhanced Hack)" />
   <rom id="lastbld2s01" name="Last Blade 2 (Unlimited Credits In Console Mode)" />
   <rom id="lastbld2s02" name="Last Blade 2 (Enable Hidden Characters V1)" />
@@ -32249,7 +32249,7 @@
   <rom id="matingd" name="The Mating Game (v0.4, Datapak)" />
   <rom id="matmania" vert="true" name="Mat Mania" />
   <rom id="mato" name="Mato" cloneof="pmd851" />
-  <rom id="matrim" name="Matrimelee / Shin Gouketsuji Ichizoku Toukon (NGM-2660) (NGH-2660)" />
+  <rom id="matrim" name="新豪血寺一族" />
   <rom id="matrima" name="Matrimelee (Bootleg/Fixed)" />
   <rom id="matrimbh" name="Matrimelee (Enable Hidden Characters V2)" />
   <rom id="matrimbl" name="Matrimelee / Shin Gouketsuji Ichizoku Toukon (bootleg)" cloneof="matrim" />
@@ -34348,9 +34348,9 @@
   <rom id="mslg3ehs" name="Metal Slug 3 (Style remix set 01)" />
   <rom id="mslg3kho" name="Metal Slug 3 (Style remix, 2003-07-28)" />
   <rom id="mslider" name="Monster Slider (Japan)" />
-  <rom id="mslug" name="Metal Slug - Super Vehicle-001" />
+  <rom id="mslug" name="合金弹头" />
   <rom id="mslug1v2" name="Metal Slug - Super Vehicle-001 (1v2 Mode, Hack)" />
-  <rom id="mslug2" name="Metal Slug 2 - Super Vehicle-001/II" />
+  <rom id="mslug2" name="合金弹头2" />
   <rom id="mslug2ct" name="Metal Slug 2 - Super Vehicle-001/II (Survival, Hack)" />
   <rom id="mslug2dd" name="Metal Slug 2 - Super Vehicle-001/II (Starlight, Hack)" />
   <rom id="mslug2dg" name="Metal Slug 2 - Super Vehicle-001/II (Multifunction, Hack)" />
@@ -34452,7 +34452,7 @@
   <rom id="mslug2unity" name="Metal Slug 2 Unity" />
   <rom id="mslug2vqys01" name="Metal Slug 2 Turbo (Multi-Function Version, 2017-05-09)(Revised Version Remix Rev.1.0, 2020-10-12)" />
   <rom id="mslug2vqys02" name="Metal Slug 2 Turbo (Multi-Function Version, 2017-05-09)(Revised Version Remix Rev.1.1, 2020-10-12)" />
-  <rom id="mslug3" name="Metal Slug 3 (set 1)" />
+  <rom id="mslug3" name="合金弹头3" />
   <rom id="mslug3a" name="Metal Slug 3 (NGM-2560, earlier)" cloneof="mslug3" />
   <rom id="mslug3b6" name="Metal Slug 6 (bootleg of Metal Slug 3)" cloneof="mslug3" />
   <rom id="mslug3c" name="Metal Slug 3 (Enemy Remix, Hack)" />
@@ -34757,7 +34757,7 @@
   <rom id="mslug3x" name="Metal Slug 3X (Complete Collection)" />
   <rom id="mslug3xg" name="Metal Slug 3 (PPX Team Hack, Remixed by ZKW)" />
   <rom id="mslug3zh" name="Metal Slug 3 (Vehicle Summon, Hack)" />
-  <rom id="mslug4" name="Metal Slug 4 (set 1)" />
+  <rom id="mslug4" name="合金弹头4" />
   <rom id="mslug4a" name="Metal Slug 4 20th Anniversary (GOTVG Ver.2021 Hack)" />
   <rom id="mslug4ar" name="Metal Slug 4 Enemies Reset Fusion 20th Anniversary (Hack)" />
   <rom id="mslug4c" name="Metal Slug 4 (Enemy Remix, Hack)" />
@@ -34934,7 +34934,7 @@
   <rom id="mslug4zb02" name="Metal Slug 4 (Zombie Players Mode Multi-Function Edition, 2020-10-01)" />
   <rom id="mslug4zb03" name="Metal Slug 4 (Zombie Players Mode Enemies Resetting Edition, 2020-10-01)" />
   <rom id="mslug4zb04" name="Metal Slug 4 (Zombie Players Mode Enemies Resetting Multi-Function Edition, 2020-10-01)" />
-  <rom id="mslug5" name="Metal Slug 5 (set 1)" />
+  <rom id="mslug5" name="合金弹头5" />
   <rom id="mslug5ast" name="Metal Slug Asteroids" />
   <rom id="mslug5b" name="Metal Slug 5 (Bootleg)" cloneof="mslug5" />
   <rom id="mslug5b2" name="Metal Slug 5 (bootleg, set 2)" />
@@ -35305,7 +35305,7 @@
   <rom id="mslugrmpl03" name="Metal Slug (Revised Version Shotgun Extreme Remix, 2020-09-19)" />
   <rom id="mslugrmpl04" name="Metal Slug (Revised Version Super Flame Shot Extreme Remix, 2020-09-19)" />
   <rom id="mslugunity" name="Metal Slug Unity" />
-  <rom id="mslugx" name="Metal Slug X - Super Vehicle-001" />
+  <rom id="mslugx" name="合金弹头X" />
   <rom id="mslugx_prot" device="true" />
   <rom id="mslugx2r" name="Metal Slug X - Super Vehicle-001 (2R, Hack)" />
   <rom id="mslugx2r01" name="Metal Slug X (2R Version, 2020-04-26)(Big Heavy Machine Gun Flame Edition)" />
@@ -36170,7 +36170,7 @@
   <rom id="mvpd" name="MVP (set 2, US) (bootleg of FD1094 317-0143 set)" cloneof="mvp" />
   <rom id="mvpj" name="MVP (set 1, Japan, FD1094 317-0142)" cloneof="mvp" />
   <rom id="mvpjd" name="MVP (set 1, Japan) (bootleg of FD1094 317-0142 set)" cloneof="mvp" />
-  <rom id="mvsc" name="Marvel Vs. Capcom: Clash of Super Heroes (US 980123)" />
+  <rom id="mvsc" name="漫画英雄VS卡普空" />
   <rom id="mvsc2" name="Marvel vs. Capcom 2 (JPN, USA, EUR, ASI, AUS) (Rev A)" />
   <rom id="mvsc2u" name="Marvel Vs. Capcom 2: New Age of Heroes (USA, Rev A)" cloneof="mvsc2" />
   <rom id="mvsca" name="Marvel Vs. Capcom: Clash of Super Heroes (Asia 980112)" cloneof="mvsc" />
@@ -38602,7 +38602,7 @@
   <rom id="paclandm2" name="Pac-Land (Bally-Midway)" cloneof="pacland" />
   <rom id="paclandp" name="Pac-Land (United Amusements PC Engine)" />
   <rom id="pacm255" name="Pacman (Fixes 255th Maze)" />
-  <rom id="pacman" vert="true" name="PuckMan (Japan set 1)" cloneof="puckman" />
+  <rom id="pacman" vert="true" name="吃豆人" cloneof="puckman" />
   <rom id="pacman25" name="25 MAP PAC [c]" />
   <rom id="pacman25s01" name="Pac Man - (4 New Maps - After Dark)" />
   <rom id="pacman25s02" name="Pac Man - (Fruit 1)" />
@@ -41978,7 +41978,7 @@
   <rom id="punirunea" name="Punirunes (HXR-1 PCB)" cloneof="punirune" />
   <rom id="punishbs" name="The Punisher (1vs2 Match, Hack)" />
   <rom id="punishdw" name="The Punisher (Warriors, Hack)" />
-  <rom id="punisher" name="The Punisher (World)" />
+  <rom id="punisher" name="惩罚者" />
   <rom id="punisherb" name="The Punisher (bootleg)" />
   <rom id="punisherbz" name="Biaofeng Zhanjing (Chinese bootleg of The Punisher)" cloneof="punisher" />
   <rom id="punisherh" name="The Punisher (Hispanic 930422)" cloneof="punisher" />
@@ -42932,7 +42932,7 @@
   <rom id="rbff1k" name="Real Bout Fatal Fury / Real Bout Garou Densetsu (Korean release)" cloneof="rbff1" />
   <rom id="rbff1ka" name="Real Bout Fatal Fury / Real Bout Garou Densetsu (Korean release, bug fix revision)" cloneof="rbff1" />
   <rom id="rbff1ud" name="Real Bout Fatal Fury (Legends Renewed Edition, 2014-12-11)" />
-  <rom id="rbff2" name="Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - the newcomers (set 1)" />
+  <rom id="rbff2" name="饿狼传说 Real Bout 2" />
   <rom id="rbff2a" name="Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - the newcomers (set 2)" />
   <rom id="rbff2b" name="Real Bout Fatal Fury 2 (Add Alfred)" />
   <rom id="rbff2bh" name="Real Bout Fatal Fury 2 (Enable Hidden Characters &amp; Boss V2)" />
@@ -43719,7 +43719,7 @@
   <rom id="rota_115" name="Rotation VIII (v. 1.15)" cloneof="rotation" />
   <rom id="rotaryf" vert="true" name="Rotary Fighter" />
   <rom id="rotation" name="Rotation VIII (v. 1.17)" />
-  <rom id="rotd" name="Rage of the Dragons" />
+  <rom id="rotd" name="怒之铁拳" />
   <rom id="rotdb" name="Rage of the Dragons (Add Char - Console mode enabled set 4)" />
   <rom id="rotdb1" name="Rage of the Dragons (Boss Hack)(Set 01)" />
   <rom id="rotdbh" name="Rage of the Dragons (Boss Hack)(Set 02)" />
@@ -44303,7 +44303,7 @@
   <rom id="samsh5spnh3" name="Samurai Shodown V Special (Enhanced Blood v3.0)" />
   <rom id="samsh5spnzk" name="Samurai Shodown V Special (Unknown Hack, 2008-10-23)" />
   <rom id="samsho" name="Samurai Shodown / Samurai Spirits (set 1)" />
-  <rom id="samsho2" name="Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen" />
+  <rom id="samsho2" name="侍魂2" />
   <rom id="samsho2eh" name="Samurai Shodown II (Enable Hidden Characters V1)" />
   <rom id="samsho2emb" name="Samurai Shodown II (Move Modeasy Special Attacks V4, 2009-08-11)" />
   <rom id="samsho2hy" name="Samurai Shodown II (Boss hack)" />
@@ -44362,7 +44362,7 @@
   <rom id="samsho3ss" name="Samurai Shodown III (Special v0.1, 2005-09-19)" />
   <rom id="samsho3yc" name="Samurai Shodown III (Add Char - Pow hack ABC)" />
   <rom id="samsho3zk" name="Samurai Shodown III (Unlimited Credits in Console Mode, 2008-10-23)" />
-  <rom id="samsho4" name="Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin" />
+  <rom id="samsho4" name="侍魂4" />
   <rom id="samsho4bh" name="Samurai Shodown IV (Add Char with Icon)" />
   <rom id="samsho4cz" name="Samurai Shodown IV (Add Char - Ultra kill start max - Ultra kill always max)" />
   <rom id="samsho4e" name="Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (Earlier)" />
@@ -44398,7 +44398,7 @@
   <rom id="samsho4sp" name="Samurai Shodown IV (Special 2017, 2017-06-30)" />
   <rom id="samsho4wh" name="Samurai Shodown IV (Enable hidden characters v1)" />
   <rom id="samsho4zk" name="Samurai Shodown IV (Unlimited Credits in Console Mode, 2008-10-23)" />
-  <rom id="samsho5" name="Samurai Shodown V / Samurai Spirits Zero (set 1)" />
+  <rom id="samsho5" name="侍魂5" />
   <rom id="samsho5a" name="Samurai Shodown V / Samurai Spirits Zero (NGM-2700, set 2)" cloneof="samsho5" />
   <rom id="samsho5b" name="Samurai Shodown V / Samurai Spirits Zero (bootleg)" cloneof="samsho5" />
   <rom id="samsho5ba" name="Samurai Shodown V (Boss, Alternate Rev.1)" />
@@ -50842,7 +50842,7 @@
   <rom id="sf2b3" name="Street Fighter II: The World Warrior (bootleg, 910214 etc, set 3)" />
   <rom id="sf2b4" name="Street Fighter II: The World Warrior (bootleg, 910214 etc, set 4)" />
   <rom id="sf2bhh" name="Street Fighter II': Champion Edition (Hung Hsi, bootleg)" cloneof="sf2ce" />
-  <rom id="sf2ce" name="Street Fighter II' - Champion Edition (World)" />
+  <rom id="sf2ce" name="街头霸王2 冠军版" />
   <rom id="sf2cea" name="Street Fighter II' - Champion Edition (US rev A)" />
   <rom id="sf2ceb" name="Street Fighter II' - Champion Edition (US rev B)" cloneof="sf2ce" />
   <rom id="sf2ceb2" name="Street Fighter II': Champion Edition (bootleg, set 1)" cloneof="sf2ce" />
@@ -51101,7 +51101,7 @@
   <rom id="sfa2uhc" name="Street Fighter Alpha 2 - Unlock Hidden Characters (Hack By Yumeji)" />
   <rom id="sfa2ultra" name="Street Fighter Alpha 2 Ultra (Beta)" />
   <rom id="sfa2ur1" name="Street Fighter Alpha 2 (USA 960306)" cloneof="sfa2" />
-  <rom id="sfa3" name="Street Fighter Alpha 3 (US 980904)" />
+  <rom id="sfa3" name="街头霸王 Zero 3" />
   <rom id="sfa3b" name="Street Fighter Alpha 3 (Brazil 980629)" cloneof="sfa3" />
   <rom id="sfa3ce" name="Street Fighter Alpha 3 Challenger's Edition" />
   <rom id="sfa3h" name="Street Fighter Alpha 3 (Hispanic 980629)" cloneof="sfa3" />
@@ -51201,7 +51201,7 @@
   <rom id="sfiii2ns02" name="Street Fighter III 2nd Impact: Giant Attack (Boss With Simple Attack Edition, 2016-01-11)" />
   <rom id="sfiii2ns03" name="Street Fighter III 2nd Impact: Giant Attack (Hits The Second Time, 2014-11-19)" />
   <rom id="sfiii2pl" name="Street Fighter III 2nd Impact: Giant Attack (Plus v1.0)" />
-  <rom id="sfiii3" name="Street Fighter III 3rd Strike: Fight for the Future (Euro 990608)" />
+  <rom id="sfiii3" name="街头霸王3.3" />
   <rom id="sfiii3a" name="Street Fighter III 3rd Strike: Fight for the Future (USA, 990512)" />
   <rom id="sfiii3an" name="Street Fighter III 3rd Strike: Fight for the Future (Japan, 990512, NO CD)" />
   <rom id="sfiii3bh" name="Street Fighter III 3rd Strike: Fight for the Future (Enable Hidden Characters)" />
@@ -51840,7 +51840,7 @@
   <rom id="simps2pj" name="The Simpsons (2 Players Japan)" />
   <rom id="simpsn2p" name="The Simpsons (2 Players)" />
   <rom id="simpsonjr" name="Simpson Junior (bootleg of J. J. Squawkers)" cloneof="jjsquawk" />
-  <rom id="simpsons" name="The Simpsons (4 Players)" />
+  <rom id="simpsons" name="辛普森一家" />
   <rom id="simpsons2p" name="The Simpsons (2 Players World, set 1)" cloneof="simpsons" />
   <rom id="simpsons2p2" name="The Simpsons (2 Players World, set 2)" cloneof="simpsons" />
   <rom id="simpsons2p3" name="The Simpsons (2 Players World, set 3)" cloneof="simpsons" />
@@ -53889,7 +53889,7 @@
   <rom id="ssf2s01" name="Super Street Fighter II: The New Challengers (931005J, Unknown Hack, 2012-09-12)" />
   <rom id="ssf2s02" name="Super Street Fighter II: The New Challengers (930911ETC, Phoenix Edition)" />
   <rom id="ssf2s03" name="Super Street Fighter II: The New Challengers (930911ETC, Zangief instruction simplification, 2009-01-05)" />
-  <rom id="ssf2t" name="Super Street Fighter 2 Turbo (World 940223)" />
+  <rom id="ssf2t" name="超级街头霸王2X" />
   <rom id="ssf2t01" name="Super Street Fighter II Turbo (940223ETC, Accelerated Plus V0.9 Beta, 2014-12-16)" />
   <rom id="ssf2t02" name="Super Street Fighter II Turbo (940223ETC, Instruction Is Simplified, 2009-05-28)" />
   <rom id="ssf2t03" name="Super Street Fighter II Turbo (940323U, Nude Cammy)" />
@@ -54373,7 +54373,7 @@
   <rom id="strgchmp" name="Steering Champ (GQ710 97/12/18 VER. UAA)" />
   <rom id="strhoop" name="Street Hoop / Street Slam / Dunk Dream" />
   <rom id="strhoopcd" name="Street Hoop (CD conversion)" />
-  <rom id="strider" name="Strider (US)" />
+  <rom id="strider" name="飞龙" />
   <rom id="strider01" name="Strider (US, fixes graphics and music)" />
   <rom id="strider02" name="Strider (JP, fixes graphics and music)" />
   <rom id="strider04" name="Strider (SF2 conversion)" />
@@ -56496,7 +56496,7 @@
   <rom id="tmigmax" name="Mighty Max (Tiger)" />
   <rom id="tmkombat" name="Mortal Kombat (Tiger)" />
   <rom id="tmmjprd" name="Tokimeki Mahjong Paradise - Dear My Love" />
-  <rom id="tmnt" name="Teenage Mutant Ninja Turtles (4 Players US)" />
+  <rom id="tmnt" name="忍者神龟" />
   <rom id="tmnt_101" name="Teenage Mutant Ninja Turtles (1.01)" cloneof="tmnt_104" />
   <rom id="tmnt_103" name="Teenage Mutant Ninja Turtles (1.03)" cloneof="tmnt_104" />
   <rom id="tmnt_104" name="Teenage Mutant Ninja Turtles (1.04)" />
@@ -60006,7 +60006,7 @@
   <rom id="wndrmomo" name="Wonder Momo" />
   <rom id="wndrplnt" vert="true" name="Wonder Planet (Japan)" />
   <rom id="wnpost" name="Winning Post (RHG0418-04, US)" />
-  <rom id="wof" name="Warriors of Fate (World)" />
+  <rom id="wof" name="三国志2：赤壁之战" />
   <rom id="wof_100a" name="Wheel of Fortune v1.0" cloneof="wof_500a" />
   <rom id="wof_200a" name="Wheel of Fortune v2.0" cloneof="wof_500a" />
   <rom id="wof_200f" name="Wheel of Fortune v2.0 (French)" cloneof="wof_500a" />
